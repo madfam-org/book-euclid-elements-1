@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-08",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/160",
+  "minHeightPx": 392,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "default": 0,
+      "step": 1
+    },
+    "aX": {
+      "type": "number",
+      "min": 34,
+      "max": 104,
+      "default": 70,
+      "step": 1
+    },
+    "aY": {
+      "type": "number",
+      "min": 26,
+      "max": 70,
+      "default": 30,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 4. Given: AB = DE, AC = DF, BC = EF, triangle ABC, triangle DEF.",
+        "es-MX": "Paso 1 de 4. Se da: AB = DE, AC = DF, BC = EF, triángulo ABC, triángulo DEF."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-3",
+      "label": {
+        "en": "Step 3 of 4. Supposed, and it cannot be: EG, FG.",
+        "es-MX": "Paso 3 de 4. Se supone, y no puede ser: EG, FG."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/step-3.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 4. Then: angle BAC = angle EDF.",
+        "es-MX": "Paso 4 de 4. Entonces: ángulo BAC = ángulo EDF."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 8, drawn step by step. Move A: what the text proves stays true.",
+      "es-MX": "Proposición 8, trazada paso a paso. Al mover A, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

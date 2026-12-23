@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-24",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/176",
+  "minHeightPx": 363,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 7,
+      "default": 0,
+      "step": 1
+    },
+    "fSize": {
+      "type": "number",
+      "min": 24,
+      "max": 46,
+      "default": 36,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 8. Given: triangle ABC, triangle DEF, AB = DE, AC = DF, angle BAC > angle EDF.",
+        "es-MX": "Paso 1 de 8. Se da: triángulo ABC, triángulo DEF, AB = DE, AC = DF, ángulo BAC > ángulo EDF."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-3",
+      "label": {
+        "en": "Step 3 of 8. Drawn: EG, GF.",
+        "es-MX": "Paso 3 de 8. Se traza: EG, GF."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/step-3.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-8",
+      "label": {
+        "en": "Step 8 of 8. Then: BC > EF.",
+        "es-MX": "Paso 8 de 8. Entonces: BC > EF."
+      },
+      "params": {
+        "step": 7
+      },
+      "file": "plates/step-8.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 24, drawn step by step. Change its measures: what the text proves stays true.",
+      "es-MX": "Proposición 24, trazada paso a paso. Al cambiar sus medidas, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

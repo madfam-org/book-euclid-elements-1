@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-47-slide",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/270",
+  "minHeightPx": 470,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "u": {
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "default": 0
+    },
+    "angle": {
+      "type": "number",
+      "min": 26,
+      "max": 58,
+      "default": 38
+    }
+  },
+  "plates": [
+    {
+      "id": "two-squares",
+      "label": {
+        "en": "The squares on the two shorter sides",
+        "es-MX": "Los cuadrados sobre los dos lados menores"
+      },
+      "params": {
+        "u": 0
+      },
+      "file": "plates/two-squares.svg",
+      "format": "svg"
+    },
+    {
+      "id": "slid-between-parallels",
+      "label": {
+        "en": "Each has slid between its parallels",
+        "es-MX": "Cada uno se ha deslizado entre sus paralelas"
+      },
+      "params": {
+        "u": 1
+      },
+      "file": "plates/slid-between-parallels.svg",
+      "format": "svg"
+    },
+    {
+      "id": "turned",
+      "label": {
+        "en": "Each has turned a quarter",
+        "es-MX": "Cada uno ha girado un cuarto de vuelta"
+      },
+      "params": {
+        "u": 2
+      },
+      "file": "plates/turned.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-great-square",
+      "label": {
+        "en": "Together they fill the square on the longest side",
+        "es-MX": "Juntos llenan el cuadrado del lado mayor"
+      },
+      "params": {
+        "u": 3
+      },
+      "file": "plates/the-great-square.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A right angled triangle with a square on each side. The two smaller squares slide, turn and slide again until they cover the largest, and their areas stay the same all the way.",
+      "es-MX": "Un triángulo rectángulo con un cuadrado en cada lado. Los dos cuadrados menores se deslizan, giran y vuelven a deslizarse hasta cubrir el mayor, y sus áreas no cambian en todo el camino."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

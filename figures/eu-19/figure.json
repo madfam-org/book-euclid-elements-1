@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-19",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/164",
+  "minHeightPx": 396,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "default": 0,
+      "step": 1
+    },
+    "aX": {
+      "type": "number",
+      "min": 40,
+      "max": 130,
+      "default": 96,
+      "step": 1
+    },
+    "aY": {
+      "type": "number",
+      "min": 24,
+      "max": 64,
+      "default": 30,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 4. Given: triangle ABC, angle ABC > angle BCA.",
+        "es-MX": "Paso 1 de 4. Se da: triángulo ABC, ángulo ABC > ángulo BCA."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 4. Then: AC > AB.",
+        "es-MX": "Paso 4 de 4. Entonces: AC > AB."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 19, drawn step by step. Move A: what the text proves stays true.",
+      "es-MX": "Proposición 19, trazada paso a paso. Al mover A, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

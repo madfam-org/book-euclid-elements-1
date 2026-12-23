@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-33",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/156",
+  "minHeightPx": 344,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 5,
+      "default": 0,
+      "step": 1
+    },
+    "cX": {
+      "type": "number",
+      "min": 24,
+      "max": 124,
+      "default": 88,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-2",
+      "label": {
+        "en": "Step 2 of 6. Drawn: AC, BD.",
+        "es-MX": "Paso 2 de 6. Se traza: AC, BD."
+      },
+      "params": {
+        "step": 1
+      },
+      "file": "plates/step-2.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-6",
+      "label": {
+        "en": "Step 6 of 6. Then: AC parallel to BD.",
+        "es-MX": "Paso 6 de 6. Entonces: AC paralela a BD."
+      },
+      "params": {
+        "step": 5
+      },
+      "file": "plates/step-6.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 33, drawn step by step. Move C: what the text proves stays true.",
+      "es-MX": "Proposición 33, trazada paso a paso. Al mover C, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-32-inner",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/210",
+  "minHeightPx": 438,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 4,
+      "default": 0,
+      "step": 1
+    },
+    "fX": {
+      "type": "number",
+      "min": 118,
+      "max": 184,
+      "default": 146,
+      "step": 1
+    },
+    "fY": {
+      "type": "number",
+      "min": 84,
+      "max": 136,
+      "default": 108,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-5",
+      "label": {
+        "en": "Step 5 of 5. Then: angle EAB + angle ABC + angle BCD + angle CDE + angle DEA = six right angles.",
+        "es-MX": "Paso 5 de 5. Entonces: ángulo EAB + ángulo ABC + ángulo BCD + ángulo CDE + ángulo DEA = seis rectos."
+      },
+      "params": {
+        "step": 4
+      },
+      "file": "plates/step-5.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The first corollary of Proposition 32, drawn step by step. Move F: what the text proves stays true.",
+      "es-MX": "El primer corolario de la proposición 32, trazada paso a paso. Al mover F, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

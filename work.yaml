@@ -1,0 +1,64 @@
+slug: euclid-elements-book-1
+title: Elements, Book I
+subtitle: The propositions, drawn step by step
+primaryLocale: en
+locales: [en, es-MX]
+translations:
+  es-MX: { title: 'Elementos, libro I', subtitle: 'Las proposiciones, dibujadas paso a paso' }
+contributors:
+  - { name: Euclid, role: author, names: { es-MX: Euclides } }
+  - { name: Robert Simson, role: editor }
+contents:
+  - eu-900
+  - eu-010
+  - eu-020
+  - eu-030
+  - eu-401
+  - eu-402
+  - eu-403
+  - eu-404
+  - eu-405
+  - eu-406
+  - eu-407
+  - eu-408
+  - eu-409
+  - eu-410
+  - eu-411
+  - eu-412
+  - eu-413
+  - eu-414
+  - eu-415
+  - eu-416
+  - eu-417
+  - eu-418
+  - eu-419
+  - eu-420
+  - eu-421
+  - eu-422
+  - eu-423
+  - eu-424
+  - eu-425
+  - eu-426
+  - eu-427
+  - eu-428
+  - eu-429
+  - eu-430
+  - eu-431
+  - eu-432
+  - eu-433
+  - eu-434
+  - eu-435
+  - eu-436
+  - eu-437
+  - eu-438
+  - eu-439
+  - eu-440
+  - eu-441
+  - eu-442
+  - eu-443
+  - eu-444
+  - eu-445
+  - eu-446
+  - eu-447
+  - eu-448
+  - eu-801

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-48",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/164",
+  "minHeightPx": 352,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 5,
+      "default": 0,
+      "step": 1
+    },
+    "bX": {
+      "type": "number",
+      "min": 30,
+      "max": 104,
+      "default": 64,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 6. Given: triangle ABC, square of BA + square of AC = square of BC.",
+        "es-MX": "Paso 1 de 6. Se da: triángulo ABC, cuadrado de BA + cuadrado de AC = cuadrado de BC."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-5",
+      "label": {
+        "en": "Step 5 of 6. Then: DC = BC.",
+        "es-MX": "Paso 5 de 6. Entonces: DC = BC."
+      },
+      "params": {
+        "step": 4
+      },
+      "file": "plates/step-5.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-6",
+      "label": {
+        "en": "Step 6 of 6. Then: angle DAC = angle BAC.",
+        "es-MX": "Paso 6 de 6. Entonces: ángulo DAC = ángulo BAC."
+      },
+      "params": {
+        "step": 5
+      },
+      "file": "plates/step-6.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 48, drawn step by step. Move B: what the text proves stays true.",
+      "es-MX": "Proposición 48, trazada paso a paso. Al mover B, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

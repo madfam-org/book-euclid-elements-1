@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-09",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/206",
+  "minHeightPx": 391,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 5,
+      "default": 0,
+      "step": 1
+    },
+    "bX": {
+      "type": "number",
+      "min": 44,
+      "max": 120,
+      "default": 70,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 6. Given: AB, AC, angle BAC.",
+        "es-MX": "Paso 1 de 6. Se da: AB, AC, ángulo BAC."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 6. Drawn: AF.",
+        "es-MX": "Paso 4 de 6. Se traza: AF."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-6",
+      "label": {
+        "en": "Step 6 of 6. Then: angle DAF = angle EAF.",
+        "es-MX": "Paso 6 de 6. Entonces: ángulo DAF = ángulo EAF."
+      },
+      "params": {
+        "step": 5
+      },
+      "file": "plates/step-6.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 9, drawn step by step. Move B: what the text proves stays true.",
+      "es-MX": "Proposición 9, trazada paso a paso. Al mover B, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

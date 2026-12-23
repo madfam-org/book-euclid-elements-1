@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-03",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/196",
+  "minHeightPx": 425,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 4,
+      "default": 0,
+      "step": 1
+    },
+    "cSize": {
+      "type": "number",
+      "min": 46,
+      "max": 78,
+      "default": 64,
+      "step": 1
+    },
+    "bX": {
+      "type": "number",
+      "min": 200,
+      "max": 270,
+      "default": 262,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 5. Given: AB, line C.",
+        "es-MX": "Paso 1 de 5. Se da: AB, recta C."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-5",
+      "label": {
+        "en": "Step 5 of 5. Then: AE = line C.",
+        "es-MX": "Paso 5 de 5. Entonces: AE = recta C."
+      },
+      "params": {
+        "step": 4
+      },
+      "file": "plates/step-5.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 3, drawn step by step. Move B: what the text proves stays true.",
+      "es-MX": "Proposición 3, trazada paso a paso. Al mover B, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

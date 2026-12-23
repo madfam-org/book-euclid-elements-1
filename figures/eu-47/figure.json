@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-47",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/278",
+  "minHeightPx": 465,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 9,
+      "default": 0,
+      "step": 1
+    },
+    "tSize": {
+      "type": "number",
+      "min": 26,
+      "max": 58,
+      "default": 38,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 10. Given: triangle ABC, angle BAC = a right angle.",
+        "es-MX": "Paso 1 de 10. Se da: triángulo ABC, ángulo BAC = un recto."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-6",
+      "label": {
+        "en": "Step 6 of 10. Then: triangle ABD = triangle FBC, AB = FB, BD = BC.",
+        "es-MX": "Paso 6 de 10. Entonces: triángulo ABD = triángulo FBC, AB = FB, BD = BC."
+      },
+      "params": {
+        "step": 5
+      },
+      "file": "plates/step-6.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-8",
+      "label": {
+        "en": "Step 8 of 10. Then: parallelogram BL = square GB.",
+        "es-MX": "Paso 8 de 10. Entonces: paralelogramo BL = cuadrado GB."
+      },
+      "params": {
+        "step": 7
+      },
+      "file": "plates/step-8.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-9",
+      "label": {
+        "en": "Step 9 of 10. Then: parallelogram CL = square HC, AE, BK.",
+        "es-MX": "Paso 9 de 10. Entonces: paralelogramo CL = cuadrado HC, AE, BK."
+      },
+      "params": {
+        "step": 8
+      },
+      "file": "plates/step-9.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-10",
+      "label": {
+        "en": "Step 10 of 10. Then: square BDEC = square GB + square HC.",
+        "es-MX": "Paso 10 de 10. Entonces: cuadrado BDEC = cuadrado GB + cuadrado HC."
+      },
+      "params": {
+        "step": 9
+      },
+      "file": "plates/step-10.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 47, drawn step by step. Change its measures: what the text proves stays true.",
+      "es-MX": "Proposición 47, trazada paso a paso. Al cambiar sus medidas, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

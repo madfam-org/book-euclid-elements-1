@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-07",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/184",
+  "minHeightPx": 414,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 5,
+      "default": 0,
+      "step": 1
+    },
+    "dX": {
+      "type": "number",
+      "min": 160,
+      "max": 232,
+      "default": 196,
+      "step": 1
+    },
+    "dY": {
+      "type": "number",
+      "min": 32,
+      "max": 92,
+      "default": 46,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-2",
+      "label": {
+        "en": "Step 2 of 6. Supposed, and it cannot be: AC = AD, BC = BD.",
+        "es-MX": "Paso 2 de 6. Se supone, y no puede ser: AC = AD, BC = BD."
+      },
+      "params": {
+        "step": 1
+      },
+      "file": "plates/step-2.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 6. Supposed, and it cannot be: angle ACD = angle ADC, angle BCD = angle BDC.",
+        "es-MX": "Paso 4 de 6. Se supone, y no puede ser: ángulo ACD = ángulo ADC, ángulo BCD = ángulo BDC."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-6",
+      "label": {
+        "en": "Step 6 of 6. Supposed, and it cannot be: angle ECD = angle FDC, angle BCD = angle BDC.",
+        "es-MX": "Paso 6 de 6. Se supone, y no puede ser: ángulo ECD = ángulo FDC, ángulo BCD = ángulo BDC."
+      },
+      "params": {
+        "step": 5
+      },
+      "file": "plates/step-6.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 7, drawn step by step. Move D: what the text proves stays true.",
+      "es-MX": "Proposición 7, trazada paso a paso. Al mover D, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

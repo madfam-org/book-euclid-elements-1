@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-46",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/190",
+  "minHeightPx": 376,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 7,
+      "default": 0,
+      "step": 1
+    },
+    "bX": {
+      "type": "number",
+      "min": 170,
+      "max": 214,
+      "default": 206,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 8. Given: AB.",
+        "es-MX": "Paso 1 de 8. Se da: AB."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-5",
+      "label": {
+        "en": "Step 5 of 8. Then: AB = DE, AD = BE.",
+        "es-MX": "Paso 5 de 8. Entonces: AB = DE, AD = BE."
+      },
+      "params": {
+        "step": 4
+      },
+      "file": "plates/step-5.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-8",
+      "label": {
+        "en": "Step 8 of 8. Then: angle ADE = angle ABE = angle BED = a right angle, square ADEB.",
+        "es-MX": "Paso 8 de 8. Entonces: ángulo ADE = ángulo ABE = ángulo BED = un recto, cuadrado ADEB."
+      },
+      "params": {
+        "step": 7
+      },
+      "file": "plates/step-8.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 46, drawn step by step. Move B: what the text proves stays true.",
+      "es-MX": "Proposición 46, trazada paso a paso. Al mover B, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

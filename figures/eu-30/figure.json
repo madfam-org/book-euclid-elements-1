@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-30",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/190",
+  "minHeightPx": 376,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 4,
+      "default": 0,
+      "step": 1
+    },
+    "gX": {
+      "type": "number",
+      "min": 90,
+      "max": 210,
+      "default": 122,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 5. Given: AB parallel to EF, CD parallel to EF.",
+        "es-MX": "Paso 1 de 5. Se da: AB paralela a EF, CD paralela a EF."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-3",
+      "label": {
+        "en": "Step 3 of 5. Then: angle AGH = angle GHF.",
+        "es-MX": "Paso 3 de 5. Entonces: ángulo AGH = ángulo GHF."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/step-3.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-5",
+      "label": {
+        "en": "Step 5 of 5. Then: angle AGK = angle GKD, AB parallel to CD.",
+        "es-MX": "Paso 5 de 5. Entonces: ángulo AGK = ángulo GKD, AB paralela a CD."
+      },
+      "params": {
+        "step": 4
+      },
+      "file": "plates/step-5.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 30, drawn step by step. Move G: what the text proves stays true.",
+      "es-MX": "Proposición 30, trazada paso a paso. Al mover G, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

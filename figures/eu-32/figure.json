@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-32",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/170",
+  "minHeightPx": 401,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 6,
+      "default": 0,
+      "step": 1
+    },
+    "aX": {
+      "type": "number",
+      "min": 40,
+      "max": 158,
+      "default": 98,
+      "step": 1
+    },
+    "aY": {
+      "type": "number",
+      "min": 26,
+      "max": 80,
+      "default": 34,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-2",
+      "label": {
+        "en": "Step 2 of 7. Drawn: CD.",
+        "es-MX": "Paso 2 de 7. Se traza: CD."
+      },
+      "params": {
+        "step": 1
+      },
+      "file": "plates/step-2.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 7. Then: angle BAC = angle ACE.",
+        "es-MX": "Paso 4 de 7. Entonces: ángulo BAC = ángulo ACE."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-7",
+      "label": {
+        "en": "Step 7 of 7. Then: angle ABC + angle BCA + angle CAB = two right angles.",
+        "es-MX": "Paso 7 de 7. Entonces: ángulo ABC + ángulo BCA + ángulo CAB = dos rectos."
+      },
+      "params": {
+        "step": 6
+      },
+      "file": "plates/step-7.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 32, drawn step by step. Move A: what the text proves stays true.",
+      "es-MX": "Proposición 32, trazada paso a paso. Al mover A, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

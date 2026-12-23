@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-16",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/216",
+  "minHeightPx": 444,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 6,
+      "default": 0,
+      "step": 1
+    },
+    "aX": {
+      "type": "number",
+      "min": 60,
+      "max": 138,
+      "default": 104,
+      "step": 1
+    },
+    "aY": {
+      "type": "number",
+      "min": 24,
+      "max": 62,
+      "default": 32,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 7. Given: AB, AC, BC, CD.",
+        "es-MX": "Paso 1 de 7. Se da: AB, AC, BC, CD."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-3",
+      "label": {
+        "en": "Step 3 of 7. Drawn: FC, CG.",
+        "es-MX": "Paso 3 de 7. Se traza: FC, CG."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/step-3.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-6",
+      "label": {
+        "en": "Step 6 of 7. Then: angle ACD > angle BAC.",
+        "es-MX": "Paso 6 de 7. Entonces: ángulo ACD > ángulo BAC."
+      },
+      "params": {
+        "step": 5
+      },
+      "file": "plates/step-6.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-7",
+      "label": {
+        "en": "Step 7 of 7. Then: angle BCG = angle ACD, angle ACD > angle ABC.",
+        "es-MX": "Paso 7 de 7. Entonces: ángulo BCG = ángulo ACD, ángulo ACD > ángulo ABC."
+      },
+      "params": {
+        "step": 6
+      },
+      "file": "plates/step-7.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 16, drawn step by step. Move A: what the text proves stays true.",
+      "es-MX": "Proposición 16, trazada paso a paso. Al mover A, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

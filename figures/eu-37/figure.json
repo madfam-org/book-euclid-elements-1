@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-37",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/156",
+  "minHeightPx": 344,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 5,
+      "default": 0,
+      "step": 1
+    },
+    "dX": {
+      "type": "number",
+      "min": 134,
+      "max": 194,
+      "default": 176,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 6. Given: triangle ABC, triangle DBC, AD parallel to BC.",
+        "es-MX": "Paso 1 de 6. Se da: triángulo ABC, triángulo DBC, AD paralela a BC."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-3",
+      "label": {
+        "en": "Step 3 of 6. Drawn: BE parallel to CA, CF parallel to BD.",
+        "es-MX": "Paso 3 de 6. Se traza: BE paralela a CA, CF paralela a BD."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/step-3.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-6",
+      "label": {
+        "en": "Step 6 of 6. Then: triangle ABC = triangle DBC.",
+        "es-MX": "Paso 6 de 6. Entonces: triángulo ABC = triángulo DBC."
+      },
+      "params": {
+        "step": 5
+      },
+      "file": "plates/step-6.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 37, drawn step by step. Move D: what the text proves stays true.",
+      "es-MX": "Proposición 37, trazada paso a paso. Al mover D, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

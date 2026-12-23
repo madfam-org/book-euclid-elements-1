@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-45",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/232",
+  "minHeightPx": 459,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 7,
+      "default": 0,
+      "step": 1
+    },
+    "cX": {
+      "type": "number",
+      "min": 116,
+      "max": 150,
+      "default": 132,
+      "step": 1
+    },
+    "cY": {
+      "type": "number",
+      "min": 72,
+      "max": 100,
+      "default": 88,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 8. Given: figure ABCD, angle E.",
+        "es-MX": "Paso 1 de 8. Se da: figura ABCD, ángulo E."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-6",
+      "label": {
+        "en": "Step 6 of 8. Then: angle KHM = two right angles, angle MHG = angle HGF.",
+        "es-MX": "Paso 6 de 8. Entonces: ángulo KHM = dos rectos, ángulo MHG = ángulo HGF."
+      },
+      "params": {
+        "step": 5
+      },
+      "file": "plates/step-6.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-7",
+      "label": {
+        "en": "Step 7 of 8. Then: angle HGF + angle HGL = two right angles.",
+        "es-MX": "Paso 7 de 8. Entonces: ángulo HGF + ángulo HGL = dos rectos."
+      },
+      "params": {
+        "step": 6
+      },
+      "file": "plates/step-7.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-8",
+      "label": {
+        "en": "Step 8 of 8. Then: parallelogram FKML = figure ABCD.",
+        "es-MX": "Paso 8 de 8. Entonces: paralelogramo FKML = figura ABCD."
+      },
+      "params": {
+        "step": 7
+      },
+      "file": "plates/step-8.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 45, drawn step by step. Move C: what the text proves stays true.",
+      "es-MX": "Proposición 45, trazada paso a paso. Al mover C, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

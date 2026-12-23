@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-angles",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/150",
+  "minHeightPx": 382,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 4,
+      "default": 0,
+      "step": 1
+    },
+    "dX": {
+      "type": "number",
+      "min": 110,
+      "max": 160,
+      "default": 140,
+      "step": 1
+    },
+    "dY": {
+      "type": "number",
+      "min": 36,
+      "max": 100,
+      "default": 62,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-2",
+      "label": {
+        "en": "Step 2 of 5. Taken: angle ABC.",
+        "es-MX": "Paso 2 de 5. Se toma: ángulo ABC."
+      },
+      "params": {
+        "step": 1
+      },
+      "file": "plates/step-2.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-3",
+      "label": {
+        "en": "Step 3 of 5. Taken: angle ABD.",
+        "es-MX": "Paso 3 de 5. Se toma: ángulo ABD."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/step-3.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 5. Taken: angle DBC.",
+        "es-MX": "Paso 4 de 5. Se toma: ángulo DBC."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The names of angles, drawn step by step. Move D: what the text proves stays true.",
+      "es-MX": "Los nombres de los ángulos, trazada paso a paso. Al mover D, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-31",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/152",
+  "minHeightPx": 384,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 4,
+      "default": 0,
+      "step": 1
+    },
+    "aX": {
+      "type": "number",
+      "min": 70,
+      "max": 232,
+      "default": 168,
+      "step": 1
+    },
+    "aY": {
+      "type": "number",
+      "min": 28,
+      "max": 70,
+      "default": 38,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 5. Given: point A, BC.",
+        "es-MX": "Paso 1 de 5. Se da: punto A, BC."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 5. Drawn: AF.",
+        "es-MX": "Paso 4 de 5. Se traza: AF."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-5",
+      "label": {
+        "en": "Step 5 of 5. Then: EF parallel to BC.",
+        "es-MX": "Paso 5 de 5. Entonces: EF paralela a BC."
+      },
+      "params": {
+        "step": 4
+      },
+      "file": "plates/step-5.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 31, drawn step by step. Move A: what the text proves stays true.",
+      "es-MX": "Proposición 31, trazada paso a paso. Al mover A, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

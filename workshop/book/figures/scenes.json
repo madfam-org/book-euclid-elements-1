@@ -1,0 +1,418 @@
+{
+ "eu-01": {
+  "plates": [
+   "step-1",
+   "step-4",
+   "step-6"
+  ],
+  "scene": true
+ },
+ "eu-02": {
+  "plates": [
+   "step-1",
+   "step-5",
+   "step-8"
+  ],
+  "scene": true
+ },
+ "eu-03": {
+  "plates": [
+   "step-1",
+   "step-5"
+  ],
+  "scene": true
+ },
+ "eu-04": {
+  "plates": [
+   "step-1",
+   "step-2",
+   "step-3",
+   "step-5"
+  ],
+  "scene": true
+ },
+ "eu-05": {
+  "plates": [
+   "step-2",
+   "step-4",
+   "step-5",
+   "step-7",
+   "step-8"
+  ],
+  "scene": true
+ },
+ "eu-06": {
+  "plates": [
+   "step-1",
+   "step-2",
+   "step-3"
+  ],
+  "scene": true
+ },
+ "eu-07": {
+  "plates": [
+   "step-2",
+   "step-4",
+   "step-6"
+  ],
+  "scene": true
+ },
+ "eu-08": {
+  "plates": [
+   "step-1",
+   "step-3",
+   "step-4"
+  ],
+  "scene": true
+ },
+ "eu-09": {
+  "plates": [
+   "step-1",
+   "step-4",
+   "step-6"
+  ],
+  "scene": true
+ },
+ "eu-10": {
+  "plates": [
+   "step-1",
+   "step-3",
+   "step-5"
+  ],
+  "scene": true
+ },
+ "eu-11": {
+  "plates": [
+   "step-1",
+   "step-4",
+   "step-6"
+  ],
+  "scene": true
+ },
+ "eu-11-cor": {
+  "plates": [
+   "step-4",
+   "step-1"
+  ],
+  "scene": false
+ },
+ "eu-12": {
+  "plates": [
+   "step-1",
+   "step-4",
+   "step-6"
+  ],
+  "scene": true
+ },
+ "eu-13": {
+  "plates": [
+   "step-1",
+   "step-3",
+   "step-5"
+  ],
+  "scene": true
+ },
+ "eu-14": {
+  "plates": [
+   "step-1",
+   "step-2",
+   "step-3"
+  ],
+  "scene": true
+ },
+ "eu-15": {
+  "plates": [
+   "step-1",
+   "step-2",
+   "step-3",
+   "step-4",
+   "step-5"
+  ],
+  "scene": true
+ },
+ "eu-16": {
+  "plates": [
+   "step-1",
+   "step-3",
+   "step-6",
+   "step-7"
+  ],
+  "scene": true
+ },
+ "eu-17": {
+  "plates": [
+   "step-1",
+   "step-5"
+  ],
+  "scene": true
+ },
+ "eu-18": {
+  "plates": [
+   "step-1",
+   "step-5"
+  ],
+  "scene": true
+ },
+ "eu-19": {
+  "plates": [
+   "step-1",
+   "step-4"
+  ],
+  "scene": true
+ },
+ "eu-20": {
+  "plates": [
+   "step-1",
+   "step-3",
+   "step-7"
+  ],
+  "scene": true
+ },
+ "eu-21": {
+  "plates": [
+   "step-1",
+   "step-5",
+   "step-7"
+  ],
+  "scene": true
+ },
+ "eu-22": {
+  "plates": [
+   "step-1",
+   "step-5",
+   "step-7"
+  ],
+  "scene": true
+ },
+ "eu-23": {
+  "plates": [
+   "step-1",
+   "step-4"
+  ],
+  "scene": true
+ },
+ "eu-24": {
+  "plates": [
+   "step-1",
+   "step-3",
+   "step-8"
+  ],
+  "scene": true
+ },
+ "eu-25": {
+  "plates": [
+   "step-1",
+   "step-4"
+  ],
+  "scene": true
+ },
+ "eu-26": {
+  "plates": [
+   "step-1",
+   "step-3",
+   "step-4",
+   "step-6"
+  ],
+  "scene": true
+ },
+ "eu-27": {
+  "plates": [
+   "step-1",
+   "step-3",
+   "step-4"
+  ],
+  "scene": true
+ },
+ "eu-28": {
+  "plates": [
+   "step-1",
+   "step-3",
+   "step-6"
+  ],
+  "scene": true
+ },
+ "eu-29": {
+  "plates": [
+   "step-1",
+   "step-5"
+  ],
+  "scene": true
+ },
+ "eu-30": {
+  "plates": [
+   "step-1",
+   "step-3",
+   "step-5"
+  ],
+  "scene": true
+ },
+ "eu-31": {
+  "plates": [
+   "step-1",
+   "step-4",
+   "step-5"
+  ],
+  "scene": true
+ },
+ "eu-32": {
+  "plates": [
+   "step-2",
+   "step-4",
+   "step-7"
+  ],
+  "scene": true
+ },
+ "eu-32-inner": {
+  "plates": [
+   "step-5"
+  ],
+  "scene": true
+ },
+ "eu-32-outer": {
+  "plates": [
+   "step-4"
+  ],
+  "scene": true
+ },
+ "eu-33": {
+  "plates": [
+   "step-2",
+   "step-6"
+  ],
+  "scene": true
+ },
+ "eu-34": {
+  "plates": [
+   "step-1",
+   "step-4",
+   "step-6"
+  ],
+  "scene": true
+ },
+ "eu-35": {
+  "plates": [
+   "step-1",
+   "step-2",
+   "step-6"
+  ],
+  "scene": true
+ },
+ "eu-36": {
+  "plates": [
+   "step-1",
+   "step-4",
+   "step-6"
+  ],
+  "scene": true
+ },
+ "eu-37": {
+  "plates": [
+   "step-1",
+   "step-3",
+   "step-6"
+  ],
+  "scene": true
+ },
+ "eu-38": {
+  "plates": [
+   "step-1",
+   "step-3",
+   "step-6"
+  ],
+  "scene": true
+ },
+ "eu-39": {
+  "plates": [
+   "step-1",
+   "step-3",
+   "step-4"
+  ],
+  "scene": true
+ },
+ "eu-40": {
+  "plates": [
+   "step-1",
+   "step-3",
+   "step-4"
+  ],
+  "scene": true
+ },
+ "eu-41": {
+  "plates": [
+   "step-1",
+   "step-5"
+  ],
+  "scene": true
+ },
+ "eu-42": {
+  "plates": [
+   "step-1",
+   "step-4",
+   "step-6",
+   "step-8"
+  ],
+  "scene": true
+ },
+ "eu-43": {
+  "plates": [
+   "step-1",
+   "step-2",
+   "step-4",
+   "step-5"
+  ],
+  "scene": true
+ },
+ "eu-44": {
+  "plates": [
+   "step-1",
+   "step-3",
+   "step-6",
+   "step-8",
+   "step-9"
+  ],
+  "scene": true
+ },
+ "eu-45": {
+  "plates": [
+   "step-1",
+   "step-6",
+   "step-7",
+   "step-8"
+  ],
+  "scene": true
+ },
+ "eu-46": {
+  "plates": [
+   "step-1",
+   "step-5",
+   "step-8"
+  ],
+  "scene": true
+ },
+ "eu-47": {
+  "plates": [
+   "step-1",
+   "step-6",
+   "step-8",
+   "step-9",
+   "step-10"
+  ],
+  "scene": true
+ },
+ "eu-48": {
+  "plates": [
+   "step-1",
+   "step-5",
+   "step-6"
+  ],
+  "scene": true
+ },
+ "eu-angles": {
+  "plates": [
+   "step-2",
+   "step-3",
+   "step-4"
+  ],
+  "scene": true
+ }
+}

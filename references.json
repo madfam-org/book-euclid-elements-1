@@ -1,0 +1,60 @@
+[
+  {
+    "id": "simson-1806",
+    "type": "book",
+    "title": "The Elements of Euclid; viz. the First Six Books, together with the Eleventh and Twelfth",
+    "author": [
+      {
+        "literal": "Euclid"
+      }
+    ],
+    "translator": [
+      {
+        "family": "Simson",
+        "given": "Robert"
+      }
+    ],
+    "edition": "13",
+    "publisher-place": "London",
+    "issued": {
+      "date-parts": [
+        [
+          1806
+        ]
+      ]
+    }
+  },
+  {
+    "id": "euclides-1774",
+    "type": "book",
+    "title": "Los seis primeros libros, y el undécimo, y duodécimo de los Elementos de Euclides, traducidos de nuevo sobre la versión latina de Federico Comandino",
+    "author": [
+      {
+        "literal": "Euclides"
+      }
+    ],
+    "publisher": "Joachin Ibarra",
+    "publisher-place": "Madrid",
+    "issued": {
+      "date-parts": [
+        [
+          1774
+        ]
+      ]
+    }
+  },
+  {
+    "id": "scan-euclides",
+    "type": "webpage",
+    "title": "Los seis primeros libros y el undécimo, y duodécimo de los Elementos de Euclides (scan and text layer)",
+    "publisher": "Wikimedia Commons",
+    "URL": "https://commons.wikimedia.org/wiki/File:Los_seis_primeros_libros_y_el_undecimo,_y_duodecimo_de_los_elementos_de_Euclides.pdf"
+  },
+  {
+    "id": "scan-simson",
+    "type": "webpage",
+    "title": "The Elements of Euclid, 1806 (scan and text layer)",
+    "publisher": "Internet Archive",
+    "URL": "https://archive.org/details/elementsofeuclid00eucluoft"
+  }
+]

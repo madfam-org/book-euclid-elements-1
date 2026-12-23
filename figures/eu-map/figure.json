@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-map",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/402",
+  "minHeightPx": 640,
+  "maxPayloadKb": 112,
+  "parameters": {
+    "n": {
+      "type": "number",
+      "min": 1,
+      "max": 48,
+      "default": 47
+    },
+    "look": {
+      "type": "enum",
+      "values": [
+        "down",
+        "up"
+      ],
+      "default": "down"
+    }
+  },
+  "plates": [
+    {
+      "id": "proposition-1",
+      "label": {
+        "en": "What rests on proposition 1",
+        "es-MX": "Lo que descansa en la proposición 1"
+      },
+      "params": {
+        "n": 1,
+        "look": "up"
+      },
+      "file": "plates/proposition-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "proposition-4",
+      "label": {
+        "en": "What rests on proposition 4",
+        "es-MX": "Lo que descansa en la proposición 4"
+      },
+      "params": {
+        "n": 4,
+        "look": "up"
+      },
+      "file": "plates/proposition-4.svg",
+      "format": "svg"
+    },
+    {
+      "id": "proposition-16",
+      "label": {
+        "en": "What proposition 16 rests on",
+        "es-MX": "En qué descansa la proposición 16"
+      },
+      "params": {
+        "n": 16,
+        "look": "down"
+      },
+      "file": "plates/proposition-16.svg",
+      "format": "svg"
+    },
+    {
+      "id": "proposition-47",
+      "label": {
+        "en": "What proposition 47 rests on",
+        "es-MX": "En qué descansa la proposición 47"
+      },
+      "params": {
+        "n": 47,
+        "look": "down"
+      },
+      "file": "plates/proposition-47.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The 48 propositions in rows. The lowest rows cite nothing before them; every other stands above all that its proof cites. Lines lead from the chosen proposition to all it rests on.",
+      "es-MX": "Las 48 proposiciones en filas. Las de abajo no citan nada anterior; cada una de las demás está encima de todo lo que cita su demostración. De la proposición elegida salen líneas hacia todas aquellas en las que descansa."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

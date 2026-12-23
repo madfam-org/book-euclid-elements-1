@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-04",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/160",
+  "minHeightPx": 392,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 4,
+      "default": 0,
+      "step": 1
+    },
+    "aX": {
+      "type": "number",
+      "min": 30,
+      "max": 112,
+      "default": 62,
+      "step": 1
+    },
+    "aY": {
+      "type": "number",
+      "min": 24,
+      "max": 70,
+      "default": 30,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 5. Given: AB = DE, AC = DF, angle BAC = angle EDF, triangle ABC, triangle DEF.",
+        "es-MX": "Paso 1 de 5. Se da: AB = DE, AC = DF, ángulo BAC = ángulo EDF, triángulo ABC, triángulo DEF."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-2",
+      "label": {
+        "en": "Step 2 of 5. The triangle ABC is laid on the triangle DEF.",
+        "es-MX": "Paso 2 de 5. El triángulo ABC se pone sobre el triángulo DEF."
+      },
+      "params": {
+        "step": 1
+      },
+      "file": "plates/step-2.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-3",
+      "label": {
+        "en": "Step 3 of 5. Then: BC = EF.",
+        "es-MX": "Paso 3 de 5. Entonces: BC = EF."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/step-3.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-5",
+      "label": {
+        "en": "Step 5 of 5. Then: angle ABC = angle DEF, angle ACB = angle DFE.",
+        "es-MX": "Paso 5 de 5. Entonces: ángulo ABC = ángulo DEF, ángulo ACB = ángulo DFE."
+      },
+      "params": {
+        "step": 4
+      },
+      "file": "plates/step-5.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 4, drawn step by step. Move A: what the text proves stays true.",
+      "es-MX": "Proposición 4, trazada paso a paso. Al mover A, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

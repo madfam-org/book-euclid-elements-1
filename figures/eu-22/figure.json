@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-22",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/228",
+  "minHeightPx": 411,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 6,
+      "default": 0,
+      "step": 1
+    },
+    "bSize": {
+      "type": "number",
+      "min": 44,
+      "max": 104,
+      "default": 84,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 7. Given: line A, line B, line C.",
+        "es-MX": "Paso 1 de 7. Se da: recta A, recta B, recta C."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-5",
+      "label": {
+        "en": "Step 5 of 7. Drawn: KF, KG.",
+        "es-MX": "Paso 5 de 7. Se traza: KF, KG."
+      },
+      "params": {
+        "step": 4
+      },
+      "file": "plates/step-5.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-7",
+      "label": {
+        "en": "Step 7 of 7. Then: triangle KFG, KF = line A, FG = line B, GK = line C.",
+        "es-MX": "Paso 7 de 7. Entonces: triángulo KFG, KF = recta A, FG = recta B, GK = recta C."
+      },
+      "params": {
+        "step": 6
+      },
+      "file": "plates/step-7.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 22, drawn step by step. Change its measures: what the text proves stays true.",
+      "es-MX": "Proposición 22, trazada paso a paso. Al cambiar sus medidas, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-06",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/184",
+  "minHeightPx": 370,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 2,
+      "default": 0,
+      "step": 1
+    },
+    "aY": {
+      "type": "number",
+      "min": 22,
+      "max": 90,
+      "default": 26,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 3. Given: angle ABC = angle ACB, AB, AC, BC.",
+        "es-MX": "Paso 1 de 3. Se da: ángulo ABC = ángulo ACB, AB, AC, BC."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-2",
+      "label": {
+        "en": "Step 2 of 3. Supposed, and it cannot be: DB = AC, DC.",
+        "es-MX": "Paso 2 de 3. Se supone, y no puede ser: DB = AC, DC."
+      },
+      "params": {
+        "step": 1
+      },
+      "file": "plates/step-2.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-3",
+      "label": {
+        "en": "Step 3 of 3. Then: AB = AC.",
+        "es-MX": "Paso 3 de 3. Entonces: AB = AC."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/step-3.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 6, drawn step by step. Move A: what the text proves stays true.",
+      "es-MX": "Proposición 6, trazada paso a paso. Al mover A, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

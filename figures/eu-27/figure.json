@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-27",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/164",
+  "minHeightPx": 352,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "default": 0,
+      "step": 1
+    },
+    "eX": {
+      "type": "number",
+      "min": 50,
+      "max": 160,
+      "default": 92,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 4. Given: AB, CD, EF, angle AEF = angle EFD.",
+        "es-MX": "Paso 1 de 4. Se da: AB, CD, EF, ángulo AEF = ángulo EFD."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-3",
+      "label": {
+        "en": "Step 3 of 4. Supposed, and it cannot be: angle AEF > angle EFG.",
+        "es-MX": "Paso 3 de 4. Se supone, y no puede ser: ángulo AEF > ángulo EFG."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/step-3.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 4. Then: AB parallel to CD.",
+        "es-MX": "Paso 4 de 4. Entonces: AB paralela a CD."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 27, drawn step by step. Move E: what the text proves stays true.",
+      "es-MX": "Proposición 27, trazada paso a paso. Al mover E, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

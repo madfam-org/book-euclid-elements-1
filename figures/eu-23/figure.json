@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-23",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/160",
+  "minHeightPx": 392,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "default": 0,
+      "step": 1
+    },
+    "dX": {
+      "type": "number",
+      "min": 54,
+      "max": 116,
+      "default": 96,
+      "step": 1
+    },
+    "dY": {
+      "type": "number",
+      "min": 28,
+      "max": 92,
+      "default": 40,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 4. Given: AB, CD, CE, angle DCE.",
+        "es-MX": "Paso 1 de 4. Se da: AB, CD, CE, ángulo DCE."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 4. Then: angle DCE = angle FAG.",
+        "es-MX": "Paso 4 de 4. Entonces: ángulo DCE = ángulo FAG."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 23, drawn step by step. Move D: what the text proves stays true.",
+      "es-MX": "Proposición 23, trazada paso a paso. Al mover D, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

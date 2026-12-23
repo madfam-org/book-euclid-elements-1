@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-05",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/236",
+  "minHeightPx": 419,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 7,
+      "default": 0,
+      "step": 1
+    },
+    "aY": {
+      "type": "number",
+      "min": 22,
+      "max": 62,
+      "default": 26,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-2",
+      "label": {
+        "en": "Step 2 of 8. Drawn: BD, CE.",
+        "es-MX": "Paso 2 de 8. Se traza: BD, CE."
+      },
+      "params": {
+        "step": 1
+      },
+      "file": "plates/step-2.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 8. Drawn: FC, GB.",
+        "es-MX": "Paso 4 de 8. Se traza: FC, GB."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-5",
+      "label": {
+        "en": "Step 5 of 8. Then: FC = GB, angle ACF = angle ABG, angle AFC = angle AGB.",
+        "es-MX": "Paso 5 de 8. Entonces: FC = GB, ángulo ACF = ángulo ABG, ángulo AFC = ángulo AGB."
+      },
+      "params": {
+        "step": 4
+      },
+      "file": "plates/step-5.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-7",
+      "label": {
+        "en": "Step 7 of 8. Then: angle FBC = angle GCB, angle BCF = angle CBG.",
+        "es-MX": "Paso 7 de 8. Entonces: ángulo FBC = ángulo GCB, ángulo BCF = ángulo CBG."
+      },
+      "params": {
+        "step": 6
+      },
+      "file": "plates/step-7.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-8",
+      "label": {
+        "en": "Step 8 of 8. Then: angle ABC = angle ACB.",
+        "es-MX": "Paso 8 de 8. Entonces: ángulo ABC = ángulo ACB."
+      },
+      "params": {
+        "step": 7
+      },
+      "file": "plates/step-8.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 5, drawn step by step. Move A: what the text proves stays true.",
+      "es-MX": "Proposición 5, trazada paso a paso. Al mover A, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

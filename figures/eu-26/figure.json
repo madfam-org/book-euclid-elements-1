@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-26",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/164",
+  "minHeightPx": 396,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 5,
+      "default": 0,
+      "step": 1
+    },
+    "aX": {
+      "type": "number",
+      "min": 36,
+      "max": 100,
+      "default": 58,
+      "step": 1
+    },
+    "aY": {
+      "type": "number",
+      "min": 24,
+      "max": 62,
+      "default": 30,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 6. Given: triangle ABC, triangle DEF, angle ABC = angle DEF, angle BCA = angle EFD, BC = EF.",
+        "es-MX": "Paso 1 de 6. Se da: triángulo ABC, triángulo DEF, ángulo ABC = ángulo DEF, ángulo BCA = ángulo EFD, BC = EF."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-3",
+      "label": {
+        "en": "Step 3 of 6. Then: AB = DE, AC = DF, angle BAC = angle EDF.",
+        "es-MX": "Paso 3 de 6. Entonces: AB = DE, AC = DF, ángulo BAC = ángulo EDF."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/step-3.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 6. Given: AB = DE.",
+        "es-MX": "Paso 4 de 6. Se da: AB = DE."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-6",
+      "label": {
+        "en": "Step 6 of 6. Then: BC = EF, AC = DF, angle BAC = angle EDF.",
+        "es-MX": "Paso 6 de 6. Entonces: BC = EF, AC = DF, ángulo BAC = ángulo EDF."
+      },
+      "params": {
+        "step": 5
+      },
+      "file": "plates/step-6.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 26, drawn step by step. Move A: what the text proves stays true.",
+      "es-MX": "Proposición 26, trazada paso a paso. Al mover A, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

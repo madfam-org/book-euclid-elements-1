@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-10",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/178",
+  "minHeightPx": 409,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 4,
+      "default": 0,
+      "step": 1
+    },
+    "bX": {
+      "type": "number",
+      "min": 170,
+      "max": 224,
+      "default": 216,
+      "step": 1
+    },
+    "bY": {
+      "type": "number",
+      "min": 130,
+      "max": 160,
+      "default": 154,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 5. Given: AB.",
+        "es-MX": "Paso 1 de 5. Se da: AB."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-3",
+      "label": {
+        "en": "Step 3 of 5. Drawn: CD, angle ACD = angle BCD.",
+        "es-MX": "Paso 3 de 5. Se traza: CD, ángulo ACD = ángulo BCD."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/step-3.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-5",
+      "label": {
+        "en": "Step 5 of 5. Then: AD = DB.",
+        "es-MX": "Paso 5 de 5. Entonces: AD = DB."
+      },
+      "params": {
+        "step": 4
+      },
+      "file": "plates/step-5.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 10, drawn step by step. Move B: what the text proves stays true.",
+      "es-MX": "Proposición 10, trazada paso a paso. Al mover B, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

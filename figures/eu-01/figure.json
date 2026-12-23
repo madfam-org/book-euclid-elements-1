@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-01",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/226",
+  "minHeightPx": 453,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 5,
+      "default": 0,
+      "step": 1
+    },
+    "bX": {
+      "type": "number",
+      "min": 150,
+      "max": 194,
+      "default": 190,
+      "step": 1
+    },
+    "bY": {
+      "type": "number",
+      "min": 98,
+      "max": 128,
+      "default": 118,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 6. Given: AB.",
+        "es-MX": "Paso 1 de 6. Se da: AB."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 6. Drawn: CA, CB.",
+        "es-MX": "Paso 4 de 6. Se traza: CA, CB."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-6",
+      "label": {
+        "en": "Step 6 of 6. Then: CA = AB = BC, triangle ABC.",
+        "es-MX": "Paso 6 de 6. Entonces: CA = AB = BC, triángulo ABC."
+      },
+      "params": {
+        "step": 5
+      },
+      "file": "plates/step-6.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 1, drawn step by step. Move B: what the text proves stays true.",
+      "es-MX": "Proposición 1, trazada paso a paso. Al mover B, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

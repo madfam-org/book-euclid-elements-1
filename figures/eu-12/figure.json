@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-12",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/186",
+  "minHeightPx": 416,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 5,
+      "default": 0,
+      "step": 1
+    },
+    "cX": {
+      "type": "number",
+      "min": 122,
+      "max": 178,
+      "default": 150,
+      "step": 1
+    },
+    "cY": {
+      "type": "number",
+      "min": 26,
+      "max": 58,
+      "default": 34,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 6. Given: AB, point C.",
+        "es-MX": "Paso 1 de 6. Se da: AB, punto C."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 6. Drawn: CF, CH, CG, FH = HG.",
+        "es-MX": "Paso 4 de 6. Se traza: CF, CH, CG, FH = HG."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-6",
+      "label": {
+        "en": "Step 6 of 6. Then: angle CHF = angle CHG = a right angle.",
+        "es-MX": "Paso 6 de 6. Entonces: ángulo CHF = ángulo CHG = un recto."
+      },
+      "params": {
+        "step": 5
+      },
+      "file": "plates/step-6.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 12, drawn step by step. Move C: what the text proves stays true.",
+      "es-MX": "Proposición 12, trazada paso a paso. Al mover C, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

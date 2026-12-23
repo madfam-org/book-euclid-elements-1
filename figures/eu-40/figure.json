@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-40",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/156",
+  "minHeightPx": 344,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "default": 0,
+      "step": 1
+    },
+    "dX": {
+      "type": "number",
+      "min": 140,
+      "max": 262,
+      "default": 204,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 4. Given: triangle ABC = triangle DEF, triangle ABC, triangle DEF, BC = EF, BF.",
+        "es-MX": "Paso 1 de 4. Se da: triángulo ABC = triángulo DEF, triángulo ABC, triángulo DEF, BC = EF, BF."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-3",
+      "label": {
+        "en": "Step 3 of 4. Supposed, and it cannot be: AG, GF, triangle GEF.",
+        "es-MX": "Paso 3 de 4. Se supone, y no puede ser: AG, GF, triángulo GEF."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/step-3.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 4. Then: AD parallel to BF.",
+        "es-MX": "Paso 4 de 4. Entonces: AD paralela a BF."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 40, drawn step by step. Move D: what the text proves stays true.",
+      "es-MX": "Proposición 40, trazada paso a paso. Al mover D, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

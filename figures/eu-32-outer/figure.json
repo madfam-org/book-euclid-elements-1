@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-32-outer",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/216",
+  "minHeightPx": 400,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "default": 0,
+      "step": 1
+    },
+    "sSize": {
+      "type": "number",
+      "min": 4,
+      "max": 100,
+      "default": 100,
+      "step": 4
+    }
+  },
+  "plates": [
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 4. Then: angle ABD + outer angle at A + outer angle at G + outer angle at E + outer angle at C = four right angles.",
+        "es-MX": "Paso 4 de 4. Entonces: ángulo ABD + ángulo exterior en A + ángulo exterior en G + ángulo exterior en E + ángulo exterior en C = cuatro rectos."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The second corollary of Proposition 32, drawn step by step. Change its measures: what the text proves stays true.",
+      "es-MX": "El segundo corolario de la proposición 32, trazada paso a paso. Al cambiar sus medidas, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

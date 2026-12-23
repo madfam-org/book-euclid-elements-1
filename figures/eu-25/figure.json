@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-25",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/164",
+  "minHeightPx": 352,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "default": 0,
+      "step": 1
+    },
+    "fSize": {
+      "type": "number",
+      "min": 24,
+      "max": 46,
+      "default": 34,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 4. Given: triangle ABC, triangle DEF, AB = DE, AC = DF, BC > EF.",
+        "es-MX": "Paso 1 de 4. Se da: triángulo ABC, triángulo DEF, AB = DE, AC = DF, BC > EF."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 4. Then: angle BAC > angle EDF.",
+        "es-MX": "Paso 4 de 4. Entonces: ángulo BAC > ángulo EDF."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 25, drawn step by step. Change its measures: what the text proves stays true.",
+      "es-MX": "Proposición 25, trazada paso a paso. Al cambiar sus medidas, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

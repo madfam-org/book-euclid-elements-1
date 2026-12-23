@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-42",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/180",
+  "minHeightPx": 410,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 7,
+      "default": 0,
+      "step": 1
+    },
+    "aX": {
+      "type": "number",
+      "min": 30,
+      "max": 112,
+      "default": 72,
+      "step": 1
+    },
+    "wSize": {
+      "type": "number",
+      "min": 52,
+      "max": 112,
+      "default": 68,
+      "step": 2
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 8. Given: triangle ABC, angle D.",
+        "es-MX": "Paso 1 de 8. Se da: triángulo ABC, ángulo D."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 8. Drawn: AG parallel to EC, CG parallel to EF.",
+        "es-MX": "Paso 4 de 8. Se traza: AG paralela a EC, CG paralela a EF."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-6",
+      "label": {
+        "en": "Step 6 of 8. Then: triangle ABC = 2 × triangle AEC.",
+        "es-MX": "Paso 6 de 8. Entonces: triángulo ABC = 2 × triángulo AEC."
+      },
+      "params": {
+        "step": 5
+      },
+      "file": "plates/step-6.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-8",
+      "label": {
+        "en": "Step 8 of 8. Then: parallelogram FECG = triangle ABC.",
+        "es-MX": "Paso 8 de 8. Entonces: paralelogramo FECG = triángulo ABC."
+      },
+      "params": {
+        "step": 7
+      },
+      "file": "plates/step-8.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 42, drawn step by step. Move A: what the text proves stays true.",
+      "es-MX": "Proposición 42, trazada paso a paso. Al mover A, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

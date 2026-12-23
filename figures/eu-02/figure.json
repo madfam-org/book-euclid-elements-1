@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-02",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/238",
+  "minHeightPx": 465,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 7,
+      "default": 0,
+      "step": 1
+    },
+    "cX": {
+      "type": "number",
+      "min": 184,
+      "max": 208,
+      "default": 200,
+      "step": 1
+    },
+    "cY": {
+      "type": "number",
+      "min": 108,
+      "max": 146,
+      "default": 128,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 8. Given: point A, BC.",
+        "es-MX": "Paso 1 de 8. Se da: punto A, BC."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-5",
+      "label": {
+        "en": "Step 5 of 8. Drawn: circle with centre D, at the distance DG.",
+        "es-MX": "Paso 5 de 8. Se traza: círculo de centro D y distancia DG."
+      },
+      "params": {
+        "step": 4
+      },
+      "file": "plates/step-5.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-8",
+      "label": {
+        "en": "Step 8 of 8. Then: AL = BG = BC.",
+        "es-MX": "Paso 8 de 8. Entonces: AL = BG = BC."
+      },
+      "params": {
+        "step": 7
+      },
+      "file": "plates/step-8.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 2, drawn step by step. Move C: what the text proves stays true.",
+      "es-MX": "Proposición 2, trazada paso a paso. Al mover C, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

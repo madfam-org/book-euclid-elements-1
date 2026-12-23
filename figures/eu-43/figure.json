@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eu-43",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/184",
+  "minHeightPx": 370,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 4,
+      "default": 0,
+      "step": 1
+    },
+    "uSize": {
+      "type": "number",
+      "min": 20,
+      "max": 80,
+      "default": 38,
+      "step": 2
+    }
+  },
+  "plates": [
+    {
+      "id": "step-1",
+      "label": {
+        "en": "Step 1 of 5. Given: parallelogram ABCD, AC, EF, HG.",
+        "es-MX": "Paso 1 de 5. Se da: paralelogramo ABCD, AC, EF, HG."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/step-1.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-2",
+      "label": {
+        "en": "Step 2 of 5. Then: triangle ABC = triangle ADC.",
+        "es-MX": "Paso 2 de 5. Entonces: triángulo ABC = triángulo ADC."
+      },
+      "params": {
+        "step": 1
+      },
+      "file": "plates/step-2.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-4",
+      "label": {
+        "en": "Step 4 of 5. Then: triangle KGC = triangle KFC.",
+        "es-MX": "Paso 4 de 5. Entonces: triángulo KGC = triángulo KFC."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/step-4.svg",
+      "format": "svg"
+    },
+    {
+      "id": "step-5",
+      "label": {
+        "en": "Step 5 of 5. Then: parallelogram BK = parallelogram KD.",
+        "es-MX": "Paso 5 de 5. Entonces: paralelogramo BK = paralelogramo KD."
+      },
+      "params": {
+        "step": 4
+      },
+      "file": "plates/step-5.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Proposition 43, drawn step by step. Change its measures: what the text proves stays true.",
+      "es-MX": "Proposición 43, trazada paso a paso. Al cambiar sus medidas, lo que el texto demuestra sigue siendo cierto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}
